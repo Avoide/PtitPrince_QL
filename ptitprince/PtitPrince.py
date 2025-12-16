@@ -1387,7 +1387,7 @@ def RainCloud_QL(
         n_plots += 1
         sns.pointplot(x = x, y = y, hue = hue, data = data,
                       orient = orient, order = order, hue_order = hue_order,
-                      dodge = width_box/2., ax = ax, **kwpoint)
+                      ax = ax, **kwpoint)
 
     # Set alpha for violin and boxplot elements
     # This affects PolyCollections (violin), PathPatches (boxplot boxes), and Lines (boxplot whiskers)
